@@ -1816,6 +1816,7 @@ async function lance(id,ami,defi,tt){
 $('indice').textContent=t('bindice');$('solution').textContent=t('bsolution');$('s1').textContent=$('s2').textContent=$('s3').textContent=t('swipe');$('gratuit').textContent=t('gratuit');$('reprend').textContent=t('reprend');
 for(const b of document.querySelectorAll('.defier')){b.textContent=t('defier');b.onclick=()=>partage(x=>{b.textContent=x;setTimeout(()=>b.textContent=t('defier'),2500)})}
 $('phrase').textContent=t(R.tiktok?'promo2':'promo');$('indep').textContent=t('indep');$('lichess').textContent=t('lichess');
+{const PIED={"en":["Privacy","Legal"],"fr":["Confidentialité","Mentions légales"],"es":["Privacidad","Aviso legal"],"pt":["Privacidade","Aviso legal"],"de":["Datenschutz","Impressum"],"it":["Privacy","Note legali"],"tr":["Gizlilik","Yasal bilgiler"],"id":["Privasi","Info hukum"],"hi":["गोपनीयता","कानूनी जानकारी"],"ru":["Конфиденциальность","Правовая информация"],"pl":["Prywatność","Informacje prawne"],"nl":["Privacy","Juridische info"]}[L];$('conf').textContent=PIED[0];$('conf').href='/privacy/#'+L;$('ment').textContent=PIED[1];$('ment').href=L==='fr'?'/legal/#fr':'/legal/'}
 const url=R.etat==='testeurs'?R.testeurs:R.etat==='sortie'?R.play:'';
 if(url){$('appli').href=url;$('appli').textContent=t(R.etat);$('appli').hidden=false}else{$('etat').textContent=t('bientot');$('etat').hidden=false}
 // le temps part quand le problème arrive à l'écran
