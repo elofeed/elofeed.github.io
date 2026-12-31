@@ -1,3 +1,4 @@
+:root{color-scheme:only light}@media(prefers-color-scheme:dark){:root{color-scheme:only light}}
 @font-face{font-family:Gabarito;src:url(f/gabarito.woff2);font-display:swap}@font-face{font-family:Figtree;font-weight:300 900;src:url(f/figtree.woff2);font-display:swap}
 *{box-sizing:border-box;margin:0}[hidden]{display:none!important}
 html,body{height:100%;background:#21130c}body{color:#fff;font:400 16px/1.4 Figtree,system-ui,sans-serif;-webkit-text-size-adjust:100%}
